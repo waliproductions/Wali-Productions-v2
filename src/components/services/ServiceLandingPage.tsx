@@ -110,7 +110,7 @@ export function ServiceLandingPage({ service, categoryTitle }: Props) {
                 <path d="M6 1L1 3v2.5C1 8.5 3 11 6 12c3-1 5-3.5 5-6.5V3L6 1z" />
               </svg>
               <span className="text-xs font-medium text-[#93c5fd]">
-                Government-relevant capability · VOSB eligible
+                Government-relevant capability · SBA-Certified SDVOSB / VOSB
               </span>
             </motion.div>
           )}

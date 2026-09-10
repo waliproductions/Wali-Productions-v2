@@ -25,6 +25,13 @@ export type IndustryItem = {
   description: string;
 };
 
+export type CertificationHighlight = {
+  label: string;
+  detail: string;
+  icon?: string;
+  alt?: string;
+};
+
 export type HomeContent = {
   hero: {
     eyebrow: string;
@@ -50,6 +57,7 @@ export type HomeContent = {
     eyebrow: string;
     heading: string;
     body: string;
+    certifications: CertificationHighlight[];
     items: FeatureItem[];
   };
   process: {
@@ -86,14 +94,14 @@ export const homeContent: HomeContent = {
     primaryCta: { label: "Start a Project", href: "/start" },
     secondaryCta: { label: "Explore Our Capabilities", href: "/services" },
     trustBadges: [
-      "Veteran-Owned Small Business (VOSB)",
-      "Government Contracting Ready",
-      "Springfield, Missouri",
+      "SBA-Certified SDVOSB",
+      "SBA-Certified VOSB",
+      "SAM.gov Registered",
     ],
   },
   stats: [
     { value: "12+", label: "Technology Domains", sublabel: "Full-spectrum capabilities" },
-    { value: "VOSB", label: "Veteran-Owned", sublabel: "SAM.gov registration in progress" },
+    { value: "SDVOSB", label: "SBA-Certified", sublabel: "VOSB · SAM.gov Active" },
     { value: "5", label: "Practice Areas", sublabel: "Software · Security · AI · Cloud · Gov" },
     { value: "24hr", label: "Response Time", sublabel: "Commitment to every inquiry" },
   ],
@@ -129,6 +137,24 @@ export const homeContent: HomeContent = {
     eyebrow: "Government Contracting",
     heading: "Disciplined technology delivery for the public sector.",
     body: "We deliver standards-based technology services to federal, state, and local government agencies with the accountability, documentation, and security posture that mission-critical operations demand.",
+    certifications: [
+      {
+        label: "SBA-Certified SDVOSB",
+        detail: "Service-Disabled Veteran-Owned Small Business",
+        icon: "/branding/certifications/sba-sdvosb-certified.png",
+        alt: "SBA Service-Disabled Veteran-Owned Certified icon",
+      },
+      {
+        label: "SBA-Certified VOSB",
+        detail: "Veteran-Owned Small Business",
+        icon: "/branding/certifications/sba-vosb-certified.png",
+        alt: "SBA Veteran-Owned Certified icon",
+      },
+      {
+        label: "SAM.gov Registered",
+        detail: "Active federal registration",
+      },
+    ],
     items: [
       {
         title: "Military-Grade Discipline",

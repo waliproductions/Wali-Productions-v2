@@ -57,10 +57,13 @@ export function Footer() {
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               <span className="rounded-md border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-neutral-400">
+                SBA-Certified SDVOSB
+              </span>
+              <span className="rounded-md border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-neutral-400">
                 VOSB
               </span>
               <span className="rounded-md border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-neutral-400">
-                Gov Ready
+                SAM.gov Registered
               </span>
             </div>
           </div>
@@ -143,7 +146,7 @@ export function Footer() {
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <p className="text-xs text-neutral-500">
-              Veteran-Owned · Government Contracting Ready
+              SBA-Certified SDVOSB · VOSB
             </p>
             {siteConfig.legal.length > 0 && (
               <ul className="flex gap-4">

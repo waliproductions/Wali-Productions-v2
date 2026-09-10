@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { governmentContent } from "@/config/government";
 
@@ -8,7 +9,8 @@ function isPending(value: string): boolean {
 }
 
 export function RegistrationStatus() {
-  const { eyebrow, heading, note, items } = governmentContent.registration;
+  const { eyebrow, heading, note, certifications, items } =
+    governmentContent.registration;
 
   return (
     <section
@@ -33,12 +35,52 @@ export function RegistrationStatus() {
           >
             {heading}
           </h2>
-          <p role="note" className="mt-3 text-sm text-neutral-500 dark:text-neutral-400">
-            {note}
+          <p className="mt-3 text-sm text-neutral-500 dark:text-neutral-400">
+            {certifications.intro}
           </p>
         </motion.div>
 
-        <dl className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+          {certifications.badges.map((badge, i) => (
+            <motion.div
+              key={badge.program}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: i * 0.08 }}
+              className="flex items-center gap-5 rounded-xl border border-black/8 bg-white p-5 shadow-card dark:border-white/8 dark:bg-white/[0.03]"
+            >
+              <Image
+                src={badge.icon}
+                alt={badge.alt}
+                width={72}
+                height={90}
+                className="h-[90px] w-[72px] shrink-0 object-contain"
+              />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#4A7DB5]">
+                  SBA-Certified
+                </p>
+                <h3 className="mt-1 font-display text-base font-bold tracking-tight text-[#0D1B2A] dark:text-white">
+                  {badge.title}
+                </h3>
+                <p className="mt-1 text-sm font-semibold text-neutral-500 dark:text-neutral-400">
+                  {badge.program}
+                </p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-neutral-500 dark:text-neutral-500">
+          {certifications.disclaimer}
+        </p>
+
+        <p role="note" className="mt-10 max-w-3xl text-sm text-neutral-500 dark:text-neutral-400">
+          {note}
+        </p>
+
+        <dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {items.map((item, i) => (
             <motion.div
               key={item.label}
@@ -61,7 +103,7 @@ export function RegistrationStatus() {
                   {isPending(item.value) ? (
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-[#4A7DB5]/25 bg-[#EEF3FA] px-2.5 py-1 text-xs font-medium text-[#1E3A5F] dark:bg-[#4A7DB5]/10 dark:text-[#60a5fa]">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#4A7DB5]" aria-hidden="true" />
-                      In preparation
+                      Not currently verified
                     </span>
                   ) : (
                     <span className="text-sm font-semibold text-[#0D1B2A] dark:text-white">{item.value}</span>

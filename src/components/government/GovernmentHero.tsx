@@ -10,9 +10,9 @@ export function GovernmentHero() {
       headline={headline}
       subhead={subhead}
       badges={[
-        "Veteran-Owned Small Business (VOSB)",
-        "SAM.gov Registration in Preparation",
-        "Federal, State & Local",
+        "SBA-Certified SDVOSB",
+        "SBA-Certified VOSB",
+        "SAM.gov Registered",
         "Security-First Delivery",
       ]}
     />

@@ -377,7 +377,7 @@ export const servicesContent: ServicesContent = {
             "Alignment with federal security frameworks (NIST, FISMA)",
             "Section 508 accessibility compliance",
             "Detailed project documentation and reporting",
-            "Veteran-Owned set-aside eligibility",
+            "SBA-Certified SDVOSB & VOSB contracting eligibility",
           ],
           deliverables: [
             "Technology deliverables per engagement scope",
@@ -461,7 +461,7 @@ export const servicesContent: ServicesContent = {
       },
       {
         question: "Do you work with government agencies?",
-        answer: "Yes. Wali Productions LLC is structured and preparing for government contracting as a Veteran-Owned Small Business (VOSB). We deliver technology services with the documentation discipline, security posture, and compliance standards that government work requires. Our SAM.gov registration is in preparation.",
+        answer: "Yes. Wali Productions LLC is SBA-certified as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), and is actively registered in SAM.gov. We deliver technology services with the documentation discipline, security posture, and compliance standards that government work requires.",
       },
       {
         question: "Do you serve churches, nonprofits, and ministries?",

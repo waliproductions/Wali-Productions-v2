@@ -6,13 +6,14 @@
  * GOVERNMENT_TECHNOLOGY_SERVICES, COMPETITIVE_ADVANTAGES, BUSINESS_CAPABILITIES,
  * BUSINESS_INFORMATION, COMPANY_PROFILE, and CORE_MESSAGES.
  *
- * Per canonical policy and the founder's instructions, official identifiers
- * (UEI, CAGE, NAICS) and specific past performance are NOT invented; they remain
- * `pending()` placeholders until issued/documented. Registration items that are
- * documented as in progress are shown accurately as "in preparation"
- * (CERTIFICATIONS policy permits describing pending items as in progress when
- * accurate). This copy must only be changed through the approved documentation
- * process.
+ * Wali Productions LLC is SBA-certified through the Veteran Small Business
+ * Certification (VetCert) program as a Service-Disabled Veteran-Owned Small
+ * Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), and is actively
+ * registered in SAM.gov. Per canonical policy and the founder's instructions,
+ * official identifiers (UEI, CAGE, NAICS) and specific past performance are NOT
+ * invented; they remain `pending()` placeholders — displayed publicly as "Not
+ * currently verified" — until issued, documented, and confirmed by the founder.
+ * This copy must only be changed through the approved documentation process.
  */
 
 /** Marks detail that is not yet documented/verified and records its source. */
@@ -34,6 +35,14 @@ export type Capability = {
 export type RegistrationItem = {
   label: string;
   value: string;
+};
+
+/** An official SBA certification badge — icon must be an unmodified official SBA asset. */
+export type CertificationBadge = {
+  program: string;
+  title: string;
+  icon: string;
+  alt: string;
 };
 
 export type ProcurementStep = {
@@ -79,6 +88,11 @@ export type GovernmentContent = {
     eyebrow: string;
     heading: string;
     note: string;
+    certifications: {
+      intro: string;
+      disclaimer: string;
+      badges: CertificationBadge[];
+    };
     items: RegistrationItem[];
   };
   pastPerformance: {
@@ -99,14 +113,14 @@ export const governmentContent: GovernmentContent = {
     identity: "Christian Veteran-Owned Technology & Digital Solutions",
     headline: "Government technology services, delivered with discipline.",
     subhead:
-      "Wali Productions LLC is preparing and positioning itself to pursue government contracting opportunities as a Christian veteran-owned technology and digital solutions company.",
+      "Wali Productions LLC is SBA-certified as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB), and is actively registered in SAM.gov to pursue government contracting opportunities as a Christian veteran-owned technology and digital solutions company.",
   },
   readiness: {
-    eyebrow: "Government Ready",
-    heading: "Positioned and preparing to support government missions.",
+    eyebrow: "Certified & Registered",
+    heading: "Certified, registered, and ready to support government missions.",
     paragraphs: [
       "Wali Productions LLC provides professional technology services that support federal, state, and local government agencies through ethical, reliable, and standards-based solutions, delivered with disciplined planning, technical excellence, and thorough documentation.",
-      "The company is actively preparing for government contracting, maintaining its documentation, registrations, certifications, and identifiers accurately and updating them as official information changes.",
+      "Wali Productions LLC is certified by the U.S. Small Business Administration through the Veteran Small Business Certification (VetCert) program as both a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), and is actively registered in SAM.gov. The company maintains its documentation, registrations, certifications, and identifiers accurately and updates them as official information changes.",
     ],
   },
   competencies: {
@@ -185,7 +199,7 @@ export const governmentContent: GovernmentContent = {
     eyebrow: "Procurement Pathway",
     heading: "How to engage Wali Productions LLC.",
     body: "Wali Productions LLC is structured and prepared to support government procurement — as a prime contractor for small business set-aside opportunities and as a subcontractor to prime contractors requiring specialized technology capabilities.",
-    setAsideNote: "As a Veteran-Owned Small Business (VOSB), Wali Productions LLC is eligible for veteran-owned set-aside contracting opportunities under federal acquisition regulations. SAM.gov registration and full VOSB documentation are in preparation.",
+    setAsideNote: "Wali Productions LLC is SBA-certified as both a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB). Certified SDVOSBs may compete for qualifying sole-source and set-aside contracting opportunities across the federal government. Certified VOSBs may compete for qualifying sole-source and set-aside opportunities through the Department of Veterans Affairs Vets First program.",
     steps: [
       {
         step: "01",
@@ -220,13 +234,31 @@ export const governmentContent: GovernmentContent = {
   registration: {
     eyebrow: "Certifications & Registration",
     heading: "Certifications & registration status.",
-    note: "Official identifiers are published only when verified. Wali Productions LLC is preparing its government registrations; items not yet issued are shown as in preparation or pending.",
+    note: "Official identifiers are published only when verified. UEI, CAGE, and NAICS codes are shown as not currently verified until confirmed; SAM.gov registration and SBA certification status reflect current, active standing.",
+    certifications: {
+      intro: "Certified through the U.S. Small Business Administration Veteran Small Business Certification (VetCert) program.",
+      disclaimer: "SBA certification identifies participation in an SBA federal contracting certification program and does not constitute SBA endorsement of Wali Productions LLC or its services.",
+      badges: [
+        {
+          program: "SDVOSB",
+          title: "Service-Disabled Veteran-Owned Small Business",
+          icon: "/branding/certifications/sba-sdvosb-certified.png",
+          alt: "SBA Service-Disabled Veteran-Owned Certified icon",
+        },
+        {
+          program: "VOSB",
+          title: "Veteran-Owned Small Business",
+          icon: "/branding/certifications/sba-vosb-certified.png",
+          alt: "SBA Veteran-Owned Certified icon",
+        },
+      ],
+    },
     items: [
       { label: "UEI (Unique Entity ID)", value: pending("verified UEI", "02-Government/BUSINESS_INFORMATION (to be maintained as issued)") },
       { label: "CAGE Code", value: pending("verified CAGE code", "02-Government (to be maintained as issued)") },
-      { label: "SAM.gov Registration", value: "In preparation" },
+      { label: "SAM.gov Registration", value: "Active" },
       { label: "NAICS Codes", value: pending("NAICS codes to be confirmed", "02-Government/NAICS_CODES.md (to be maintained per official registration)") },
-      { label: "Certifications", value: "SAM.gov registration and SBA certification in preparation" },
+      { label: "Certifications", value: "SBA-Certified SDVOSB and VOSB (VetCert)" },
       { label: "Business Type", value: "Veteran-Owned Limited Liability Company (LLC)" },
     ],
   },

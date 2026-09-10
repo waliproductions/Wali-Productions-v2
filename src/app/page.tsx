@@ -17,7 +17,7 @@ export const metadata = buildMetadata({
   absoluteTitle:
     "Wali Productions — Enterprise Technology Consulting | Springfield, Missouri",
   description:
-    "Wali Productions LLC — Veteran-Owned technology consulting based in Springfield, Missouri. Custom software, cybersecurity, AI integration, cloud solutions, and government IT for agencies, nonprofits, churches, and businesses nationwide. VOSB-eligible. Government contracting ready.",
+    "Wali Productions LLC — SBA-certified SDVOSB and VOSB technology consulting based in Springfield, Missouri. Custom software, cybersecurity, AI integration, cloud solutions, and government IT for agencies, nonprofits, churches, and businesses nationwide. Actively registered in SAM.gov.",
   path: "/",
 });
 

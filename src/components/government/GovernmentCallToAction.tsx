@@ -10,7 +10,7 @@ export function GovernmentCallToAction() {
       body={body}
       primaryCta={{ label: "Start a Project", href: "/start" }}
       secondaryLink={{ label: "View capability statement", href: "/capability-statement" }}
-      note="VOSB · Government Contracting Ready · Response within 24 hours"
+      note="SBA-Certified SDVOSB · VOSB · Response within 24 hours"
     />
   );
 }

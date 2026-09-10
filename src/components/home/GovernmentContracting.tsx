@@ -1,17 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { homeContent } from "@/config/home";
 
-const GOV_CERTIFICATIONS = [
-  { label: "Veteran-Owned Small Business", abbr: "VOSB" },
-  { label: "SAM.gov Registration in Preparation", abbr: "SAM" },
-  { label: "Government Contracting Ready", abbr: "GOV" },
-];
-
 export function GovernmentContracting() {
-  const { eyebrow, heading, body, items } = homeContent.government;
+  const { eyebrow, heading, body, certifications, items } = homeContent.government;
 
   return (
     <section aria-labelledby="government-heading" className="relative overflow-hidden">
@@ -61,13 +56,24 @@ export function GovernmentContracting() {
 
             {/* Certifications */}
             <div className="mt-8 flex flex-wrap gap-3">
-              {GOV_CERTIFICATIONS.map((cert) => (
+              {certifications.map((cert) => (
                 <div
-                  key={cert.abbr}
-                  className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2 backdrop-blur-sm"
+                  key={cert.label}
+                  className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-white/5 px-4 py-2 backdrop-blur-sm"
                 >
-                  <span className="text-xs font-bold text-[#4A7DB5]">{cert.abbr}</span>
-                  <span className="text-xs text-white/60">{cert.label}</span>
+                  {cert.icon && (
+                    <Image
+                      src={cert.icon}
+                      alt={cert.alt ?? ""}
+                      width={20}
+                      height={25}
+                      className="h-[25px] w-5 shrink-0 object-contain"
+                    />
+                  )}
+                  <div>
+                    <p className="text-xs font-bold text-white">{cert.label}</p>
+                    <p className="text-[11px] text-white/50">{cert.detail}</p>
+                  </div>
                 </div>
               ))}
             </div>

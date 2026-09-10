@@ -14,8 +14,8 @@ const CLIENT_TYPES = [
     type: "Government Agencies",
     subtitle: "Federal, state & local",
     description:
-      "Technology services built for public sector standards — NIST-aligned security, Section 508 accessibility, thorough documentation, and Veteran-Owned set-aside eligibility.",
-    highlights: ["FISMA / NIST alignment", "Section 508 compliance", "VOSB set-aside eligible", "Detailed project documentation"],
+      "Technology services built for public sector standards — NIST-aligned security, Section 508 accessibility, thorough documentation, and SBA-certified SDVOSB/VOSB set-aside eligibility.",
+    highlights: ["FISMA / NIST alignment", "Section 508 compliance", "SDVOSB / VOSB set-aside eligible", "Detailed project documentation"],
     cta: { label: "Government capabilities", href: "/government" },
   },
   {

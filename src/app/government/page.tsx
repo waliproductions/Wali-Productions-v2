@@ -11,7 +11,7 @@ import { GovernmentCallToAction } from "@/components/government/GovernmentCallTo
 export const metadata = buildMetadata({
   title: "Government Contracting",
   description:
-    "Wali Productions LLC — Veteran-Owned Small Business (VOSB) providing technology services for federal, state, and local government agencies. Software engineering, cybersecurity, AI integration, cloud solutions, and IT consulting. SAM.gov registration in preparation. VOSB set-aside eligible.",
+    "Wali Productions LLC — SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB) providing technology services for federal, state, and local government agencies. Software engineering, cybersecurity, AI integration, cloud solutions, and IT consulting. Actively registered in SAM.gov.",
   path: "/government",
 });
 

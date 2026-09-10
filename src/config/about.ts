@@ -66,9 +66,9 @@ export const aboutContent: AboutContent = {
     subhead:
       "Wali Productions LLC is a Veteran-Owned technology consulting firm committed to delivering enterprise-grade solutions with the discipline, transparency, and integrity that demanding clients require.",
     badges: [
-      "Veteran-Owned Small Business",
+      "SBA-Certified SDVOSB",
+      "SBA-Certified VOSB",
       "Enterprise Technology Consulting",
-      "Government Contracting Ready",
     ],
   },
   companyStory: {
@@ -101,7 +101,7 @@ export const aboutContent: AboutContent = {
     heading: "The discipline of service applied to technology.",
     paragraphs: [
       "Military service develops qualities that translate directly into exceptional consulting: disciplined planning, mission clarity, accountability under pressure, and the commitment to complete the objective regardless of obstacles. We apply that same standard to every client engagement.",
-      "As a Veteran-Owned Small Business (VOSB), we are positioned to serve government agencies and prime contractors through set-aside contracting vehicles while bringing the professionalism and reliability that mission-critical work demands.",
+      "Wali Productions LLC is SBA-certified as both a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), enabling us to serve government agencies and prime contractors through qualifying set-aside contracting vehicles while bringing the professionalism and reliability that mission-critical work demands.",
     ],
   },
   technologyJourney: {

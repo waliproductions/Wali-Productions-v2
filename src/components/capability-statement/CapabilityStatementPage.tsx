@@ -59,8 +59,8 @@ const INDUSTRIES = [
 
 const DIFFERENTIATORS = [
   {
-    title: "Veteran-Owned Small Business (VOSB)",
-    body: "Eligible for government set-aside contracting under veteran-owned small business preferences. Government contracting registrations in preparation.",
+    title: "SBA-Certified SDVOSB & VOSB",
+    body: "Certified by the U.S. Small Business Administration as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB), and actively registered in SAM.gov. Certified SDVOSBs may compete for qualifying federal sole-source and set-aside opportunities government-wide, while certified VOSBs may compete for qualifying opportunities through the Department of Veterans Affairs Vets First program.",
   },
   {
     title: "Senior-Level Technical Delivery",
@@ -116,7 +116,7 @@ export function CapabilityStatementPage() {
               We deliver advanced technology consulting, cybersecurity, AI integration, software engineering, and digital transformation services for government agencies and commercial enterprises.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              {["VOSB — Veteran-Owned Small Business", "Government Contracting Ready", "Enterprise-Grade Security", "Section 508 Accessibility"].map((badge) => (
+              {["SBA-Certified SDVOSB", "SBA-Certified VOSB", "Enterprise-Grade Security", "Section 508 Accessibility"].map((badge) => (
                 <span
                   key={badge}
                   className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-neutral-300"
@@ -163,15 +163,15 @@ export function CapabilityStatementPage() {
               </div>
               <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#94A3B8]">Set-Aside Eligibility</p>
-                <p className="mt-1.5 text-sm font-semibold text-white">VOSB — Veteran-Owned Small Business</p>
+                <p className="mt-1.5 text-sm font-semibold text-white">SBA-Certified SDVOSB & VOSB</p>
               </div>
               <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#94A3B8]">SAM.gov</p>
-                <p className="mt-1.5 text-sm font-semibold text-white">Registration in preparation</p>
+                <p className="mt-1.5 text-sm font-semibold text-white">Active</p>
               </div>
               <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#94A3B8]">NAICS Codes</p>
-                <p className="mt-1.5 text-sm font-semibold text-white">In preparation per SAM.gov registration</p>
+                <p className="mt-1.5 text-sm font-semibold text-white">Not currently verified</p>
                 <p className="mt-1 text-xs text-[#64748B]">Applicable categories: software publishing, computer programming, systems design, IT consulting, cybersecurity</p>
               </div>
             </div>
@@ -500,7 +500,7 @@ export function CapabilityStatementPage() {
               </Link>
             </div>
             <p className="mt-6 text-sm text-white/35">
-              VOSB · Government Contracting Ready · Response within 24 hours
+              SBA-Certified SDVOSB · VOSB · Response within 24 hours
             </p>
           </motion.div>
         </div>
