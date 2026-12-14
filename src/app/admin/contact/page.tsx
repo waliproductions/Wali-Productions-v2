@@ -124,6 +124,7 @@ export default async function AdminContactPage({
                 Showing {filteredSubmissions.length} of {submissions.length}
               </p>
             </div>
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- CSV export endpoint */}
             <a
               className="rounded-xl border border-amber-400 px-4 py-2 text-sm font-semibold text-amber-400 transition hover:bg-amber-400 hover:text-zinc-950"
               href="/admin/contact/export"

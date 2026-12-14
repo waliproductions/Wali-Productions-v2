@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
 
@@ -18,9 +18,11 @@ export function AdminShell({
   const pathname = usePathname();
 
   // Auto-close the mobile drawer whenever the route changes.
-  useEffect(() => {
+  const [previousPathname, setPreviousPathname] = useState(pathname);
+  if (previousPathname !== pathname) {
+    setPreviousPathname(pathname);
     setSidebarOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <div className="flex min-h-screen bg-zinc-950 text-zinc-100">

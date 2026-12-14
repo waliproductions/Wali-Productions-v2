@@ -1,18 +1,44 @@
-import { dirname } from "node:path";
-import { fileURLToPath } from "node:url";
-import { FlatCompat } from "@eslint/eslintrc";
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTypescript from "eslint-config-next/typescript";
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
+export default defineConfig([
+  ...nextVitals,
+  ...nextTypescript,
 
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-});
-
-const eslintConfig = [
-  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  // Existing CommonJS utility scripts.
   {
-    ignores: [".next/**", "node_modules/**", "app-data/**"],
+    files: [
+      "scripts/generate-admin-hash.cjs",
+      "scripts/seed-data.cjs",
+      "scripts/test-contact-event.js",
+      "scripts/test-contact-log.js",
+    ],
+    rules: {
+      "@typescript-eslint/no-require-imports": "off",
+    },
   },
-];
 
-export default eslintConfig;
+  // Dynamic server-rendered administrative reports
+  // intentionally calculate dates at request time.
+  {
+    files: [
+      "src/app/admin/analytics/page.tsx",
+      "src/app/admin/projects/page.tsx",
+      "src/app/admin/users/contractors/page.tsx",
+      "src/app/admin/users/page.tsx",
+    ],
+    rules: {
+      "react-hooks/purity": "off",
+    },
+  },
+
+  globalIgnores([
+    ".next/**",
+    "node_modules/**",
+    "app-data/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);

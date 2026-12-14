@@ -244,12 +244,12 @@ export default async function AdminPortfolioPage({ searchParams }: PageProps) {
               Apply
             </button>
             {hasFilter ? (
-              <a
+              <Link
                 href="/admin/portfolio"
                 className="flex h-9 items-center rounded-lg border border-zinc-700 px-3 text-sm text-zinc-400 transition hover:bg-zinc-800"
               >
                 Clear
-              </a>
+              </Link>
             ) : null}
           </div>
         </form>

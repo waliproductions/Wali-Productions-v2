@@ -324,7 +324,7 @@ export function ServiceLandingPage({ service, categoryTitle }: Props) {
               Ready to get started with {service.title.toLowerCase()}?
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-[#94A3B8]">
-              Tell us about your project and we'll respond within 24 hours with an honest assessment. No commitment required.
+              Tell us about your project and we&apos;ll respond within 24 hours with an honest assessment. No commitment required.
             </p>
             <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
