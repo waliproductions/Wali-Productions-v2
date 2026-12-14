@@ -134,7 +134,7 @@ export function ResourcesPage() {
               Topic overviews
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
-              Each topic is designed to give buyers honest, accurate context — not a sales pitch. These aren't blog posts; they're reference guides on questions we hear most often.
+              Each topic is designed to give buyers honest, accurate context — not a sales pitch. These aren&apos;t blog posts; they&apos;re reference guides on questions we hear most often.
             </p>
           </motion.div>
 
@@ -224,7 +224,7 @@ export function ResourcesPage() {
               Have a specific question or project?
             </h2>
             <p className="mt-4 text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
-              The fastest way to get clarity is a direct conversation. Tell us about your challenge and we'll give you an honest assessment.
+              The fastest way to get clarity is a direct conversation. Tell us about your challenge and we&apos;ll give you an honest assessment.
             </p>
             <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
