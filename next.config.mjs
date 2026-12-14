@@ -3,6 +3,11 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
 
+  // Avoid loopback TCP restrictions in Hostinger's build environment.
+  experimental: {
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
+
   async headers() {
     return [
       {
